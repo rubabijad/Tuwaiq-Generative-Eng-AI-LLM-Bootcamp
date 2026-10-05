@@ -1,0 +1,54 @@
+[
+  {
+    "version": "v0",
+    "what changed": "base model, zero-shot",
+    "accuracy": 0.495,
+    "invalid_rate": 0.015,
+    "per_task": {
+      "news": 0.6875,
+      "emotion": 0.36666666666666664
+    }
+  },
+  {
+    "version": "v2",
+    "what changed": "0.5B + LoRA",
+    "accuracy": 0.795,
+    "invalid_rate": 0.0,
+    "minutes": 9.474581225713093
+  },
+  {
+    "version": "v3",
+    "what changed": "1.5B base, 4-bit",
+    "accuracy": 0.555,
+    "invalid_rate": 0.09,
+    "minutes": 0.0
+  },
+  {
+    "version": "v4",
+    "what changed": "1.5B + QLoRA",
+    "accuracy": 0.725,
+    "invalid_rate": 0.0,
+    "minutes": 22.986147662003834
+  },
+  {
+    "version": "v2",
+    "what changed": "0.5B + LoRA",
+    "accuracy": 0.795,
+    "invalid_rate": 0.0,
+    "minutes": 9.474581225713093
+  },
+  {
+    "version": "v3",
+    "what changed": "1.5B base, 4-bit",
+    "accuracy": 0.555,
+    "invalid_rate": 0.09,
+    "minutes": 0.0
+  },
+  {
+    "version": "v4",
+    "what changed": "1.5B + QLoRA",
+    "accuracy": 0.725,
+    "invalid_rate": 0.0,
+    "minutes": 22.986147662003834
+  }
+]

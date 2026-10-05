@@ -1,0 +1,19 @@
+{
+  "model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "baseline_accuracy": 0.6666666666666666,
+  "dspy_accuracy": 0.7777777777777778,
+  "baseline_invalid": 0.16666666666666666,
+  "dspy_invalid": 0.0,
+  "baseline_time": 3.026667594909668,
+  "dspy_time": 12.625088930130005,
+  "fixed_by_dspy": [
+    7,
+    8,
+    14,
+    17
+  ],
+  "regressed_with_dspy": [
+    1,
+    16
+  ]
+}

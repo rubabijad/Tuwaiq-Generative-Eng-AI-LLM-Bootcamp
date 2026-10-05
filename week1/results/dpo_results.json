@@ -1,0 +1,11 @@
+{
+  "pairs": 512,
+  "your_pairs": 12,
+  "beta": 0.1,
+  "minutes": 17.832479401429495,
+  "reward_before": 1.0654998779296876,
+  "reward_after": 0.9698883056640625,
+  "improved_prompts": 8,
+  "judged_actually_better": 2,
+  "verdict": "DPO changed the held-out mean reward from +1.07 to +0.97.\nReward increased on 8 of 20 prompts, while I judged\n2 of the three highest-reward-gain answers as actually better.\nThis shows that DPO can learn the supplied preferences, but reward improvement\nshould still be checked with human judgment because higher reward is not\nautomatically the same as better answer quality."
+}
